@@ -93,6 +93,7 @@ public static void main(String[] args) {
     double e_p, e_theta, e_phi, p_phi, p_p, p_theta, open_angle
     double Q2, W, y, Mx2, x, t, tmin, z, xF, pT, eta, xi, phi, vz_e, vz_p
     double Depolarization_A, Depolarization_B, Depolarization_C, Depolarization_V, Depolarization_W
+    double p_chi2, e_chi2
     int qadb_status
     int e_fd_cut, e_vertex_cut, e_sf_cut, e_diag_cut, e_pcal_fid_cut, e_dc_fid_cut
     int p_chi2pid_cut, p_vertex_cut, p_dc_fid_cut
@@ -262,6 +263,10 @@ public static void main(String[] args) {
                         p_chi2pid_cut = variables.p_chi2pid_cut()
                         p_vertex_cut = variables.p_vertex_cut()
                         p_dc_fid_cut = variables.p_dc_fid_cut()
+
+                        // chi2 variables
+                        e_chi2 = variables.e_chi2()
+                        p_chi2 = variables.p_chi2()
 
                         // variables for fiducial and pid cuts
                         // Calorimeter

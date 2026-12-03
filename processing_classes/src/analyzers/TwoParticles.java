@@ -625,6 +625,10 @@ public class TwoParticles {
     public int p_vertex_cut() { return p_vertex_cut; }
     public int p_dc_fid_cut() { return p_dc_fid_cut; }
 
+    // PID chi2 values
+    public double e_chi2() { return e_chi2; }
+    public double p_chi2() { return p_chi2; }
+
     // Fiducial and PID values
     // Calorimeter variables
     public double pcal_lu() { return pcal_lu; }
