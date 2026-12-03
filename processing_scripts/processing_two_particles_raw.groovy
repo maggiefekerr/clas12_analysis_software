@@ -176,6 +176,7 @@ public static void main(String[] args) {
                 continue
             }
             // if (runnum > 16600 && runnum < 16700) break // Hall C bleedthrough
+            if (runnum == 16959) break; // weird run that doesn't work for a particular event
             int evnum = event.getBank("RUN::config").getInt('event', 0)
             // print(runnum+" "+evnum+"\n")
             PhysicsEvent research_Event = fitter.getPhysicsEvent(event)
@@ -197,7 +198,7 @@ public static void main(String[] args) {
             boolean applyInverseISR = Eb.isRadiativeApplied() && Eb.getEgammaGeV() > 0.0
             double Egamma = 0.0, isrTheta = 0.0, isrPhi = 0.0
 
-            if (process_event) {
+            if (process_event && (qadb_status==1)) {
                 int num_p1 = research_Event.countByPid(p1_Str.toInteger())
 
                 for (int current_p1 = 0; current_p1 < num_p1; current_p1++) {
