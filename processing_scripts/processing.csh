@@ -187,6 +187,7 @@ else if ($arg1 == "processing_scripts/processing_mc_ee.groovy") then
 else if ($arg1 == "processing_scripts/processing_two_particles_raw.groovy") then
     coatjava/bin/run-groovy -cp processing_classes/dist/processing_classes.jar "$arg1" "$arg2" "$3" "$4" "$5.txt" "$6" "$7" "$8$"
     # Run the convert_txt_to_root program
+    echo $5
     set txt_file = "$5.txt"
     set root_file = "$5.root"
     ./processing_scripts/convert_txt_to_root $txt_file $root_file $convert_arg3 $is_mc
